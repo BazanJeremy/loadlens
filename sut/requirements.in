@@ -1,7 +1,7 @@
 # Direct dependencies of the system under test. The full pinned set, transitive
 # dependencies included, is in requirements.txt (resolved in the runtime image).
-fastapi==0.162.5
-uvicorn==0.54.0
-sqlalchemy==2.1.8
+fastapi==0.165.0
+uvicorn==0.55.0
+sqlalchemy==2.1.9
 psycopg[binary]==3.3.9
-pydantic==2.14.3
+pydantic==2.14.4
